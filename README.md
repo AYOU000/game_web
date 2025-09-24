@@ -1,10 +1,8 @@
 # AUGX - Gaming Website
-https://ayou000.github.io/game_web/
 ## 🎮 Project Overview
 **"Best Gaming Site Ever!"**
-
 AUGX is a comprehensive gaming website that serves as a web gaming hub featuring trending games, top categories, and a complete gaming marketplace experience. Built with modern web technologies to create an engaging user experience for gamers.
-
+[Live Demo](https://ayou000.github.io/game_web/)
 ## ✨ Features
 
 ### 🏠 **Homepage Sections**
